@@ -1,0 +1,48 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  
+  font-family: sans-serif;
+}
+
+main {
+    text-align: center;
+}
+
+button {
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  cursor: pointer;
+  margin-top: 2rem;
+}
+
+.lock-icon {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  fill: #555;
+  margin-top: 5px;
+  transition: fill 0.3s ease;
+}
+
+.lock-icon.locked {
+  fill: #7193aa;
+}
+
+.word-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.word {
+  font-weight: bold;
+  font-size: 1.3rem;
+  margin: 5px 0;
+}
